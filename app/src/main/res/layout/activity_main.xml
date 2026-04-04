@@ -1,95 +1,96 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    >
 
 
     <Button
-        android:id="@+id/leftTop"
+        android:id="@+id/table1"
+        android:text="table 1"
+        android:layout_width="100dp"
+        android:layout_height="80dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginStart="20dp"/>
+
+    <Button
+        android:id="@+id/table2"
+        android:text="table 2"
         android:layout_width="80dp"
         android:layout_height="80dp"
-        android:text="L1"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        android:layout_margin="16dp"/>
+        android:layout_toEndOf="@id/table1"
+        android:layout_marginStart="40dp"
+        android:layout_alignTop="@id/table1"/>
+
 
     <Button
-        android:id="@+id/leftMiddle"
+        android:id="@+id/table6"
+        android:text="table 6"
+        android:layout_width="80dp"
+        android:layout_height="180dp"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="20dp"
+        android:layout_marginTop="20dp"/>
+
+
+    <Button
+        android:id="@+id/table3"
+        android:text="table 3"
         android:layout_width="80dp"
         android:layout_height="80dp"
-        android:text="L2"
-        app:layout_constraintTop_toBottomOf="@id/leftTop"
-        app:layout_constraintStart_toStartOf="parent"
-        android:layout_margin="16dp"/>
+        android:layout_below="@id/table1"
+        android:layout_marginTop="40dp"
+        android:layout_marginStart="20dp"/>
+
 
     <Button
-        android:id="@+id/leftBottom"
+        android:id="@+id/table4"
+        android:text="Table 4"
+        android:layout_width="200dp"
+        android:layout_height="80dp"
+        android:layout_below="@id/table3"
+        android:layout_marginTop="40dp"
+        android:layout_marginStart="40dp"/>
+
+
+    <Button
+        android:id="@+id/table5"
+        android:text="Table 5"
+        android:layout_width="240dp"
+        android:layout_height="80dp"
+        android:layout_below="@id/table4"
+        android:layout_marginTop="30dp"
+        android:layout_marginStart="20dp"/>
+
+
+    <Button
+        android:id="@+id/table8"
+        android:text="table 8"
+        android:layout_width="80dp"
+        android:layout_height="150dp"
+        android:layout_below="@id/table6"
+        android:layout_alignEnd="@id/table6"
+        android:layout_marginTop="30dp"/>
+
+
+    <Button
+        android:id="@+id/table7"
+        android:text="table 7"
         android:layout_width="80dp"
         android:layout_height="80dp"
-        android:text="L3"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        android:layout_margin="16dp"/>
+        android:layout_below="@id/table5"
+        android:layout_marginTop="40dp"
+        android:layout_marginStart="80dp"/>
 
 
     <Button
-        android:id="@+id/centerTop"
-        android:layout_width="120dp"
-        android:layout_height="80dp"
-        android:text="C1"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintStart_toEndOf="@id/leftTop"
-        app:layout_constraintEnd_toStartOf="@id/rightTop"
-        android:layout_margin="16dp"/>
+        android:id="@+id/table9"
+        android:text="table 9"
+        android:layout_width="260dp"
+        android:layout_height="120dp"
+        android:layout_below="@id/table7"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp"/>
 
-    <Button
-        android:id="@+id/centerMiddle"
-        android:layout_width="120dp"
-        android:layout_height="80dp"
-        android:text="C2"
-        app:layout_constraintTop_toBottomOf="@id/centerTop"
-        app:layout_constraintStart_toStartOf="@id/centerTop"
-        app:layout_constraintEnd_toEndOf="@id/centerTop"
-        android:layout_margin="16dp"/>
-
-    <Button
-        android:id="@+id/centerBottom"
-        android:layout_width="120dp"
-        android:layout_height="80dp"
-        android:text="C3"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintStart_toStartOf="@id/centerTop"
-        app:layout_constraintEnd_toEndOf="@id/centerTop"
-        android:layout_margin="16dp"/>
-
-
-    <Button
-        android:id="@+id/rightTop"
-        android:layout_width="80dp"
-        android:layout_height="80dp"
-        android:text="R1"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        android:layout_margin="16dp"/>
-
-    <Button
-        android:id="@+id/rightMiddle"
-        android:layout_width="80dp"
-        android:layout_height="80dp"
-        android:text="R2"
-        app:layout_constraintTop_toBottomOf="@id/rightTop"
-        app:layout_constraintEnd_toEndOf="parent"
-        android:layout_margin="16dp"/>
-
-    <Button
-        android:id="@+id/rightBottom"
-        android:layout_width="80dp"
-        android:layout_height="80dp"
-        android:text="R3"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        android:layout_margin="16dp"/>
-
-</androidx.constraintlayout.widget.ConstraintLayout>
+</RelativeLayout>
